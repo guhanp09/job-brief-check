@@ -38,6 +38,16 @@ class JobBriefTests(unittest.TestCase):
         self.assertIn("monthly pay", brief["pay"]["ask"])
         self.assertIsNone(brief["workplace"]["ask"])
 
+    def test_documented_default_example_shows_source_quotes(self):
+        example = Path(__file__).parents[1] / "fixtures/quick-example.txt"
+        lines = split_listing(example.read_text(encoding="utf-8"))
+        brief = render(lines, rules(lines))
+        self.assertEqual(brief["pay"]["status"], "stated")
+        self.assertEqual(brief["pay"]["evidence"][0]["line"], 2)
+        self.assertEqual(brief["workplace"]["status"], "stated")
+        self.assertEqual(brief["shift"]["status"], "unclear")
+        self.assertIn("rotate", brief["shift"]["ask"])
+
     def test_input_bounds_and_numbering(self):
         self.assertEqual(split_listing("A\n\n B \n"), ["A", "B"])
         for text in (" ", "line\n" * 33, "x" * 6001):

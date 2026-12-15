@@ -26,6 +26,8 @@ python3 job_brief.py fixtures/quick-example.txt
 python3 evaluate.py
 ~~~
 
+The example displays the quoted monthly pay and work site and suggests a question about the shift. The rules use the labelled fields in this file. For an unlabelled example with saved model output, see case 05 in the [evaluation](outputs/evaluation.json).
+
 For the local AI path, start Ollama with Qwen3 4B installed. Supply synthetic or authorised de-identified text with one clause per line.
 
 ~~~sh
