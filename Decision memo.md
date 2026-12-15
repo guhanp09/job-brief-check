@@ -18,7 +18,7 @@ This single run used Qwen3 4B in local Ollama. The 16 synthetic listings, three 
 
 - The structured-field baseline scored 22/48 exact. The model scored 42/48. Checks raised it to 45/48 and blocked three incorrect stated outputs in this run.
 - Case 07 still surfaced the interview line under an unclear workplace. Case 14 missed the real work site and asked about hours based on training. These errors make the interview/training distinction the first review priority. Hold any full rollout.
-- Median elapsed local inference was 2.79 seconds in the recorded run. That includes loopback request overhead on one machine. It is outside the pilot's proposed in-view latency budget and would call for precomputation or caching.
+- Median elapsed local inference was 2.79 seconds in the recorded run. That includes loopback request overhead on one machine. The pilot would cap added p95 detail-view latency at 150 ms as a starting budget. Serve a cached card or the unmodified listing immediately. Measure latency against the control before enabling more traffic.
 
 [Fixtures](fixtures/listings.json) · [Individual decisions](outputs/evaluation.json) · [Model observations and timings](outputs/model_observations.json) · [Ollama output schema](https://docs.ollama.com/capabilities/structured-outputs)
 
