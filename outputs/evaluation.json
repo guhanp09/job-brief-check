@@ -1,0 +1,994 @@
+{
+  "model": "qwen3:4b",
+  "cases": 16,
+  "fields": 48,
+  "metrics": {
+    "rules": {
+      "status_correct": 22,
+      "field_exact": 22,
+      "case_exact": 6,
+      "incorrect_stated": 0
+    },
+    "model": {
+      "status_correct": 43,
+      "field_exact": 42,
+      "case_exact": 12,
+      "incorrect_stated": 3
+    },
+    "checked_model": {
+      "status_correct": 46,
+      "field_exact": 45,
+      "case_exact": 14,
+      "incorrect_stated": 0
+    }
+  },
+  "detail": [
+    {
+      "id": "01",
+      "group": "labelled",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "02",
+      "group": "labelled",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "unclear",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "unclear",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "03",
+      "group": "labelled",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "conflict",
+            "lines": [
+              2,
+              3
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              5
+            ]
+          }
+        },
+        "model": {
+          "pay": null,
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              5
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "conflict",
+            "lines": [
+              2,
+              3
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              5
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "04",
+      "group": "labelled",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "05",
+      "group": "prose",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "06",
+      "group": "prose",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              1
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              1
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "07",
+      "group": "prose",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          },
+          "workplace": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          },
+          "workplace": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        }
+      }
+    },
+    {
+      "id": "08",
+      "group": "prose",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              1
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              1
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "09",
+      "group": "mixed",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "10",
+      "group": "mixed",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "11",
+      "group": "prose",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          },
+          "workplace": {
+            "status": "conflict",
+            "lines": [
+              2,
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              5
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              4
+            ]
+          },
+          "workplace": {
+            "status": "conflict",
+            "lines": [
+              2,
+              3
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              5
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "12",
+      "group": "labelled",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "conflict",
+            "lines": [
+              4,
+              5
+            ]
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "conflict",
+            "lines": [
+              4,
+              5
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "workplace": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "conflict",
+            "lines": [
+              4,
+              5
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "13",
+      "group": "prose",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        }
+      }
+    },
+    {
+      "id": "14",
+      "group": "prose",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          },
+          "workplace": null,
+          "shift": {
+            "status": "stated",
+            "lines": [
+              2
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "15",
+      "group": "mixed",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "workplace": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          },
+          "workplace": {
+            "status": "unclear",
+            "lines": [
+              2
+            ]
+          },
+          "shift": {
+            "status": "unclear",
+            "lines": [
+              4
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "16",
+      "group": "prose",
+      "results": {
+        "rules": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "missing",
+            "lines": []
+          },
+          "shift": {
+            "status": "missing",
+            "lines": []
+          }
+        },
+        "model": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "unclear",
+            "lines": [
+              1
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          }
+        },
+        "checked_model": {
+          "pay": {
+            "status": "missing",
+            "lines": []
+          },
+          "workplace": {
+            "status": "unclear",
+            "lines": [
+              1
+            ]
+          },
+          "shift": {
+            "status": "stated",
+            "lines": [
+              3
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "model": "qwen3:4b",
+  "observations": {
+    "01": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            2
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            4
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 8.186
+    },
+    "02": {
+      "response": {
+        "pay": {
+          "status": "unclear",
+          "lines": [
+            2
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            4
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 4.091
+    },
+    "03": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            2,
+            3
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            4
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            5
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 3.341
+    },
+    "04": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            2
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            4
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 3.026
+    },
+    "05": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            2
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        },
+        "shift": {
+          "status": "unclear",
+          "lines": [
+            4
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.79
+    },
+    "06": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            2
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            1
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.715
+    },
+    "07": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            4
+          ]
+        },
+        "workplace": {
+          "status": "unclear",
+          "lines": [
+            2
+          ]
+        },
+        "shift": {
+          "status": "missing",
+          "lines": []
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.47
+    },
+    "08": {
+      "response": {
+        "pay": {
+          "status": "unclear",
+          "lines": [
+            2
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            1
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.787
+    },
+    "09": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            2
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            4
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.923
+    },
+    "10": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            2
+          ]
+        },
+        "shift": {
+          "status": "unclear",
+          "lines": [
+            4
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.751
+    },
+    "11": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            4
+          ]
+        },
+        "workplace": {
+          "status": "conflict",
+          "lines": [
+            2,
+            3
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            5
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.668
+    },
+    "12": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            2
+          ]
+        },
+        "shift": {
+          "status": "conflict",
+          "lines": [
+            4,
+            5
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.615
+    },
+    "13": {
+      "response": {
+        "pay": {
+          "status": "missing",
+          "lines": []
+        },
+        "workplace": {
+          "status": "missing",
+          "lines": []
+        },
+        "shift": {
+          "status": "missing",
+          "lines": []
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.099
+    },
+    "14": {
+      "response": {
+        "pay": {
+          "status": "unclear",
+          "lines": [
+            4
+          ]
+        },
+        "workplace": {
+          "status": "stated",
+          "lines": [
+            1,
+            2
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            2
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.959
+    },
+    "15": {
+      "response": {
+        "pay": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        },
+        "workplace": {
+          "status": "unclear",
+          "lines": [
+            2
+          ]
+        },
+        "shift": {
+          "status": "unclear",
+          "lines": [
+            4
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.807
+    },
+    "16": {
+      "response": {
+        "pay": {
+          "status": "missing",
+          "lines": []
+        },
+        "workplace": {
+          "status": "unclear",
+          "lines": [
+            1
+          ]
+        },
+        "shift": {
+          "status": "stated",
+          "lines": [
+            3
+          ]
+        }
+      },
+      "error": null,
+      "elapsed_seconds": 2.642
+    }
+  },
+  "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "fixture_sha256": "b23115731dc69737c07026a78dfb7f7d874205752cd230ec53a170557337b633"
+}
